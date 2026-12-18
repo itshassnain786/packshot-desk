@@ -1,0 +1,8 @@
+/dist/
+/cmd/desktop/app.html
+/packshot
+/packshot.exe
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
